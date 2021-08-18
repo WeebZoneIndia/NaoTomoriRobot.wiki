@@ -1,4 +1,4 @@
-Help for **Misc** Module:
+Help for **Extras** Module:
 
 Other (misc) stuff
 
