@@ -1,4 +1,4 @@
-Help for **AntiFlood** module:
+Help for **Filters** module:
 
 The filter module is great for everything! filter in here is used to filter words or sentences in your chat - send notes, warn, ban those! 
 ### General (Admins)
