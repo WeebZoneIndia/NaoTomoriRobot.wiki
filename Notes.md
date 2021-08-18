@@ -1,7 +1,7 @@
 Help for **Notes** Module:
 
 Sometimes you need to save some data, like text or pictures. With notes, you can save any type of Telegram data in your chats.
-Also notes perfectly working in PM with Sophie.
+Also notes perfectly working in PM with Nao.
 
 ## Available commands
 - `/save (name) (data)`: Saves the note.
@@ -35,14 +35,14 @@ You can also add captions for pictures, just add caption text after `/save word`
 
 
 ## Saving notes from other Marie style bots
-Sophie can save notes from other bots, just reply `/save` on the saved message from another bot, saving pictures and buttons supported aswell.
+Sophie can save notes from other bots, just reply `/save` on the saved message from another bot, saving pictures and buttons supported as well.
 
 ## Retrieving notes without the formatting
 To retrieve a note without the formatting, use `/get (name) raw` or `/get (name) noformat`
 This will retrieve the note and send it without formatting it; getting you the raw note, allowing you to make easy edits.
 
 ## Removing many notes per one request
-To remove many notes you can use the /clear command, just place all note names which you want to remove as argument of the command, use | as seprator, for example:
+To remove many notes you can use the /clear command, just place all note names which you want to remove as argument of the command, use | as a separator, for example:
 `/clear note1|note2|note3`
 ![removing_many_notes.png](/removing_many_notes.png)
 
@@ -54,10 +54,10 @@ That will save a note with 3 different names, by any you can `/get` note, that c
 ## Searching notes
 ### Searching by note name
 You can search by notenames by using `/notes (search pattern)`
-![using_notes_cmd_pattern_search.png](/using_notes_cmd_pattern_search.png =x500)
+![using_notes_cmd_pattern_search.png](https://gitlab.com/SophieBot/documentations/-/raw/master/using_notes_cmd_pattern_search.png=x500)
 ### Searching by text
 You can also use a `/search (search pattern)` command to find notes which have your pattern.
-![search_notes_f.png](/search_notes_f.png)
+![search_notes_f.png](https://gitlab.com/SophieBot/documentations/-/raw/master/search_notes_f.png)
 
 ## Notes buttons and variables
 Notes support inline buttons, read the [help page about buttons](buttons) to get started with using it.
