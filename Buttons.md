@@ -4,13 +4,11 @@ Here you will know how to set up buttons in your note, welcome note, etc..
 
 There are different types of buttons!
 > Due to current Implementation adding invalid button syntax to your note will raise errors! This will be fixed in the next major version
-{.is-danger}
 
 
 ## . Button Note
 
 > Don't confuse this title with notes with buttons 😜
-{.is-info}
 
 This type of button will allow you to show specific notes to users when they click on buttons!  
 
