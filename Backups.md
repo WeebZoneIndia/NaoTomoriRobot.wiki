@@ -17,4 +17,4 @@ You can backup chat settings before editing something.
 For example, if you want to copy notes or rules between chats you can do it.
 
 ## Moving from Nao
-Nao has her own exports format which may not be compatible with other bots. Developers can integrate Sophie's format in their bot without any hassle! [Dev specifications of export file](/dev/export_file).
+Nao has her own exports format which may not be compatible with other bots. Developers can integrate Nao's format in their bot without any hassle!
