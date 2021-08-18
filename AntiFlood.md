@@ -5,7 +5,7 @@ The filter module is great for everything! filter in here is used to filter word
 - `/addfilter (word/sentence)`
 {.grid-list}
 
-As in command, this is used to add a filter. To avoid hassle when setting up the filter, Sophie will take you through an interactive setup!
+As in command, this is used to add a filter. To avoid hassle when setting up the filter, Nao will take you through an interactive setup!
 
 As of now, there are 6 actions that you can do -
 
