@@ -1,10 +1,7 @@
-Here you will know how to set up buttons in your note, welcome note, etc..
-
-# Buttons
+Here you will know how to set up buttons in your note, welcome note, etc.
 
 There are different types of buttons!
 > Due to current Implementation adding invalid button syntax to your note will raise errors! This will be fixed in the next major version
-
 
 ## Button Note
 
