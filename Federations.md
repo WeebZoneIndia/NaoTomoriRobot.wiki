@@ -38,7 +38,6 @@ Nao will reply with an inline button asking again for your confirmation!
 ---
 
 - `/fjoin (Fed ID)` or `/joinfed (Fed ID)`
-{.grid-list}
 
 As the command, This is used to join federation
 > Example: `/fjoin 60b4b742-c6d7-4ef8-b207-0f2f6800e62e`
@@ -47,7 +46,6 @@ thats wierd alphanumeric is the `fed ID`
 ---
 
 - `/fleave` or `/leavefed`
-{.grid-list}
 
 Well if you join something, you may have to leave it! Use this command to leave the federation your chat joined
 > Example: Just `/leavefed`
@@ -55,7 +53,6 @@ Well if you join something, you may have to leave it! Use this command to leave 
 ---
 
 - `/fpromote (user) (?Fed ID)`
-{.grid-list}
 
 A federation cannot be controlled just by creator for smooth run, right? add administrators to your federation using this command
 > Example: `/fpromote @username` 
@@ -65,7 +62,6 @@ Argument `Fed ID` doesn't need if you are in the chat that is following your fed
 ---
 
 - `/fdemote (user) (?Fed ID)`
-{.grid-list}
 
 Demotes the Fed admin 
 > Example: `/fdemote @username` 
@@ -75,7 +71,6 @@ Argument `Fed ID` doesn't need if you are in the chat that is following your fed
 ---
 
 - `/fsub (Fed ID)`
-{.grid-list}
 
 It is not possible that only one federation can ban all spammers, So one federation can subscribe to another federation using this command. This would ban the users banned in subscribed fed
 
@@ -85,7 +80,6 @@ Now my fed is subscribed to this `fed`
 ---
 
 - `/funsub (Fed ID)`
-{.grid-list}
 
 Not satisfied with the performance of subscribed fed? Unsubscribe them right away using this command
 
@@ -94,7 +88,6 @@ Not satisfied with the performance of subscribed fed? Unsubscribe them right awa
 ---
 
 - `/fsetlog (?Fed ID)` or `/setfedlog (?Fed ID)`
-{.grid-list}
 
 Uhm need to log all Fed actions such as ban, chats joined etc..? Use this command to do it.
 > Example: Go to the chat you want to use it as logging group
@@ -104,7 +97,6 @@ or just `/fsetlog` if the chat is in your fed!
 ---
 
 - `/funsetlog (?Fed ID)` or `/unsetfedlog (?Fed ID)`
-{.grid-list}
 
 Bored of reading logs? Want to change the logging group? Use this command to stop logging of fed actions.
 
@@ -113,7 +105,6 @@ Bored of reading logs? Want to change the logging group? Use this command to sto
 ---
 
 - `/fexport (?Fed ID)`
-{.grid-list}
 
 If you want to give fbanned users list to another fed or just for backup. Use this command
 > Example: `/fexport 60b4b742-c6d7-4ef8-b207-0f2f6800e62e`
@@ -125,18 +116,15 @@ Nao will reply to you with a JSON file.
 ---
 
 - `/fimport (?Fed ID) (file)`
-{.grid-list}
 
 Use this command to import the above-mentioned JSON file, 
 > Example:
-There are 2 methods for this, You can upload JSON file and reply to that `/fimport 41ff1283-24d2-458e-8189-40d0a39aad26` or just `fimport`
+There are 2 methods for this, You can upload a JSON file and reply to that `/fimport 41ff1283-24d2-458e-8189-40d0a39aad26` or just `fimport`
 The second method is -
 User: `/fimport 41ff1283-...` or just `/fimport`
 Nao will now say you to upload the file. Now upload the file, Voila! You made it.
-{.grid-list}
 #### Avaible for Fed admins:
 - `/fchatlist (?Fed ID)` or `/fchats (?Fed ID)`
-{.grid-list}
 
 Will send the list of chats in fed
 > Example: `/fchats 41ff1283-24d2-458e-8189-40d0a39aad26`
@@ -153,7 +141,6 @@ Or just `/fadminlist`
 ---
 
 - `/fban (user) (?Fed ID) (?reason)`: Bans users in the Fed and Feds which subscribed on this Fed
-{.grid-list} 
 
 Use this command to ban users who spams throughout the fed, User will be banned in all chats of the fed and in all fed which subscribed to this fed. `user` argument is optional, you can reply to the offended user's message. Also `fed ID` is not necessary if chat is in the fed that you are willing to ban the offended user
 
@@ -161,17 +148,15 @@ Use this command to ban users who spams throughout the fed, User will be banned 
 
 ---
 - `/sfban (user) (?Fed ID) (?reason)`
-{.grid-list}
 
 This will silently fban user! ban notification replied message will be deleted automatically after 5 seconds. This helps you to keep your chat clean
 
 ---
 - `/unfban (user) (?Fed ID) (?reason)` 
-{.grid-list}
 
 Just like above! User will be unbanned in all chats of the fed and fed which subscribed on this fed
 
-#### Avaible for all users:
+#### Available for all users:
 - `/finfo (?Fed ID)`
 
 Will send you the information and statistics about the Federation
