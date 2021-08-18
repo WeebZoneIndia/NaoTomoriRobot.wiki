@@ -52,7 +52,7 @@ That will save a note with 3 different names, by any you can `/get` note, that c
 ## Searching notes
 ### Searching by note name
 You can search by notenames by using `/notes (search pattern)`
-![using_notes_cmd_pattern_search.png](https://gitlab.com/SophieBot/documentations/-/raw/master/using_notes_cmd_pattern_search.png=x500)
+![using_notes_cmd_pattern_search.png](https://gitlab.com/SophieBot/documentations/-/raw/master/using_notes_cmd_pattern_search.png)
 ### Searching by text
 You can also use a `/search (search pattern)` command to find notes which have your pattern.
 ![search_notes_f.png](https://gitlab.com/SophieBot/documentations/-/raw/master/search_notes_f.png)
