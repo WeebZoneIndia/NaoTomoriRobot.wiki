@@ -43,4 +43,4 @@ If welcome security is enabled, the user will be welcomed with security text, if
 If the user didn't verify themself for 24 hours he/she will be kicked from the chat.
 ### Example:
 - Get the welcome message without any formatting
--> /welcome raw
+> /welcome raw
