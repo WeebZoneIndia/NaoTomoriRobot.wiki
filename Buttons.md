@@ -26,7 +26,7 @@ You can save notes with button notes without any hassle by adding the below line
 >```
 > Voila! It's that simple to create button note 🙂
 
-## . URL Button
+## URL Button
 Ah as you guessed! This method is used to add a URL button to your note. With this, you can redirect users to your website or even redirecting them to any channel, chat, or message!
 
 You can add the URL button by adding the following syntax to your note
