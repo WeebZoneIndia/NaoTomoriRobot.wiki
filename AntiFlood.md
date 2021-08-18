@@ -22,10 +22,10 @@ Replace (limit) with an integer, should be less than 200. When setting up, Nao w
 - Me: 5m (5 minutes)
 DONE!
 
-- /setfloodaction (action): Sets the action to taken when user exceeds flood limit
+> /setfloodaction (action): Sets the action to be taken when a user exceeds the flood limit
 
 Currently supported actions:
-ban
-mute
-kick
+ban, 
+mute, 
+kick, 
 More soon™
