@@ -44,11 +44,9 @@ This will retrieve the note and send it without formatting it; getting you the r
 ## Removing many notes per one request
 To remove many notes you can use the /clear command, just place all note names which you want to remove as argument of the command, use | as a separator, for example:
 `/clear note1|note2|note3`
-![removing_many_notes.png](/removing_many_notes.png)
 
 ## Notes aliases
 You can save notes with many names, for example:
-![note_aliases_save.png](/note_aliases_save.png)
 That will save a note with 3 different names, by any you can `/get` note, that can be useful if users in your chat trying to get notes which exits by other names.
 
 ## Searching notes
