@@ -6,7 +6,7 @@ There are different types of buttons!
 > Due to current Implementation adding invalid button syntax to your note will raise errors! This will be fixed in the next major version
 
 
-## . Button Note
+## Button Note
 
 > Don't confuse this title with notes with buttons 😜
 
