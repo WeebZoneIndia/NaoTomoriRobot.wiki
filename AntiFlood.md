@@ -25,7 +25,7 @@ DONE!
 - /setfloodaction (action): Sets the action to be taken when a user exceeds the flood limit
 
 Currently supported actions:
-ban
-mute
-kick
-More soon™
+- ban
+- mute
+- kick
+- More soon™
