@@ -35,7 +35,7 @@ You can also add captions for pictures, just add caption text after `/save word`
 
 
 ## Saving notes from other Marie style bots
-Sophie can save notes from other bots, just reply `/save` on the saved message from another bot, saving pictures and buttons supported as well.
+Nao can save notes from other bots, just reply `/save` on the saved message from another bot, saving pictures and buttons supported as well.
 
 ## Retrieving notes without the formatting
 To retrieve a note without the formatting, use `/get (name) raw` or `/get (name) noformat`
