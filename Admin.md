@@ -1,9 +1,9 @@
 Help for **Admin** module:
 
-# Member Commands:
+## Member Commands:
 - /adminlist: Shows all admins of the chat.
 
-# Admin commands:
+## Admin commands:
 - /promote (user) (?admin's title): Promotes the user to admin.
 - /demote (user): Demotes the user from admin.
 - /admincache: Update the admin cache, to take into account new admins/admin permissions.
