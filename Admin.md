@@ -1,4 +1,4 @@
-Help for **Admin** module:
+Help for **Admin** module -
 
 ## Member Commands:
 - /adminlist: Shows all admins of the chat.
