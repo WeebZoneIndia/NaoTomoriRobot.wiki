@@ -2,7 +2,7 @@ Help for **Restrictions** Module:
 
 General admin's rights are to restrict users and control their rules with this module you can easily do it.
 
-## Available commands
+## Available commands:
 #### Kicks
 - `/kick`: Kicks a user
 - `/skick`: Silently kicks
