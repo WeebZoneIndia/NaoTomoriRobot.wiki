@@ -11,7 +11,7 @@
 - Fully asynchronous
 - Fully open-source
 - Frequently updated
-- Sophie respects your data privacy, we constantly improving privacy and security in Sophie
+- Nao respects your data privacy, we constantly improving privacy and security in Nao
 
 **Add Nao to your chat:**
 - [NaoTomori Bot](https://t.me/NaoTomoriRobot)
