@@ -16,8 +16,7 @@ As of now, there are 6 actions that you can do -
 - `tBan the user`
 - `tMute the user`
 
-> A filter can support multiple actions !
-{.is-info}
+> A filter can support multiple actions!
 
 Ah if you don't understand what these actions are for? - actions say bot what to do when the given `word/sentence` is triggered
 
@@ -25,24 +24,23 @@ Ah if you don't understand what these actions are for? - actions say bot what to
  
 Step for setting each action differs - most of the identical!
 Here we are setting up a filter for the word `foo`
-![filter_setup.png](/filter_setup.png)
+![filter_setup.png](https://gitlab.com/SophieBot/documentations/-/raw/master/filter_setup.png)
 Actions except `send a note` , `tmute the user` , `tban the user` are directly saved. These exceptional actions like `send a note` require the note that needs to be sent. Similarly `tmute the user` and `tban the user` requires time
 
 **Saving filter with action `Send a note`**
 
-Here, I will save `foo` filter with action `Send a note`, My note name is `note` and it contains text `bar`, after clicking `Send a note` button - This is how I set up `foo` filter 
-![saving_note_filter.png](/saving_note_filter.png)
+Here, I will save `foo` filter with action `Send a note`, My note name is `note` and it contains text `bar`, after clicking the `Send a note` button - This is how I set up `foo` filter 
+![saving_note_filter.png](https://gitlab.com/SophieBot/documentations/-/raw/master/saving_note_filter.png)
 It was that easy, right? Now look how to set up `tBan the user` or `tMute the user` - Both follow the same procedure
 
 **Saving filter with action `tBan the user`**
 
-I will setup `foo` filter with action `tBan the user` or `tMute the user` for `10m` (10 minutes), after clicking button -
-![saving_time_filter.png](/saving_time_filter.png)
+I will set up `foo` filter with action `tBan the user` or `tMute the user` for `10m` (10 minutes), after clicking a button -
+![saving_time_filter.png](https://gitlab.com/SophieBot/documentations/-/raw/master/saving_time_filter.png)
 Again that was so easy too 😉
 
 ######
 - `/delfilter (filter)`
-{.grid-list}
 
 Ah, you don't like your filter? Use this command to delete the filter
 > **Example**
@@ -56,4 +54,4 @@ Ah, you don't like your filter? Use this command to delete the filter
 - `/filters` or `/listfilters`
 {.grid-list}
 
-You want to know all filter of your chat/ chat you joined? Use this command. It will list all filters along with specified actions!
+Do you want to know all filters of your chat/ chat you joined? Use this command. It will list all filters along with specified actions!
